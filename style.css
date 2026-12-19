@@ -1,11 +1,12 @@
 body {
     margin: 0;
-    background-color: #12304a;
+    background-color: #6b0c0c;
     display: flex;
     justify-content: center;
     min-height: 100vh;
     align-items: center;
     overflow: hidden;
+    font-family: "Noto-Sans-Mono", monospace;
 }
 
 .desk {
@@ -29,9 +30,29 @@ body {
     box-sizing: border-box;
     width: 300px;
     height: 150px;
-    border: 3px solid green;
+    border: 6px solid rgb(0, 1, 43);
+    box-shadow: inset 0 0 20px rgba(0, 0, 0, 0.4);
+    padding: 12px;
+    border-radius: 8px;
     background-image: url(orange_wood.jpg);
     z-index: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+}
+
+.drawer img {
+    display: block;
+    box-sizing: border-box;
+    max-width: 100%;
+    max-height: 160px;
+    margin: 0 auto;
+    padding: 8px 8px 26px;
+    background: #fff8ee;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.6);
+    transform: rotate(-3deg);
 }
 
 .magnifying-glass {
@@ -73,7 +94,7 @@ body {
     position: absolute;
     width: 80px;
     height: 80px;
-    background-image: url("wrench.png");
+    background-image: url("bear.webp");
     background-size: 25px;
     background-repeat: no-repeat;
     background-position: center;
@@ -166,6 +187,7 @@ body {
     width: 320px;
     height: 300px;
     margin-top: -150px;
+    align-items: center;
 }
 
 .stage.open-drawing {
@@ -312,4 +334,34 @@ body {
 
 #pull-right::after {
     bottom: 10px;
+}
+
+.box {
+    background-color: white;
+    padding: 10px;
+    width: 90%;
+    box-sizing: border-box;
+    border: 2px solid black;
+    border-radius: 8px;
+}
+
+.box p {
+    margin-top: 0;
+    text-align: center;
+}
+
+.box ol {
+    text-align: left;
+    padding-left: 25px;
+    margin-bottom: 0;
+}
+
+.instagram-media,
+iframe.instagram-media {
+    width: 326px !important;
+    min-width: 326px !important;
+    max-width: 326px !important;
+    margin: 0 auto !important;
+    transform: scale(0.807) translateX(-25px) !important;
+    transform-origin: top center !important;
 }
