@@ -35,6 +35,7 @@ document.onkeydown = function (event) {
         if (x === candy.offsetLeft && y === candy.offsetTop) {
             candy.classList.add("big");
             stage.classList.add("open-" + candy.id);
+            new Audio("sweet_victory.mp3").play();
         } else {
             candy.classList.remove("big");
         }

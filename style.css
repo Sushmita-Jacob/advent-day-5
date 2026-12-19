@@ -63,7 +63,7 @@ body {
     height: 100px;
     background-color: rgba(173, 216, 230, 0.35);
     border-radius: 50%;
-    border: 10px solid rgb(92, 82, 82);
+    border: 10px solid rgb(4, 6, 67);
     box-sizing: border-box;
     box-shadow: inset 0 0 15px rgba(255, 255, 255, 0.8);
     z-index: 10;
@@ -84,10 +84,10 @@ body {
     left: 69px;
     width: 12px;
     height: 55px;
-    background: rgb(77, 39, 4);
     border-radius: 6px;
     transform: rotate(-45deg);
     transform-origin: top center;
+    background: repeating-linear-gradient(45deg, #ff7700 0 6px, #2b00ff 6px 12px);
 }
 
 .object {
